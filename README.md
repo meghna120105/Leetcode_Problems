@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1563-stone-game-v](https://github.com/meghna120105/Leetcode_Problems/tree/master/1563-stone-game-v) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/meghna120105/Leetcode_Problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/meghna120105/Leetcode_Problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1992-find-all-groups-of-farmland](https://github.com/meghna120105/Leetcode_Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/meghna120105/Leetcode_Problems/tree/master/2029-stone-game-ix) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/meghna120105/Leetcode_Problems/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/meghna120105/Leetcode_Problems/tree/master/2097-valid-arrangement-of-pairs) |
@@ -305,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/meghna120105/Leetcode_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/meghna120105/Leetcode_Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/meghna120105/Leetcode_Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/meghna120105/Leetcode_Problems/tree/master/2097-valid-arrangement-of-pairs) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/meghna120105/Leetcode_Problems/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3310-remove-methods-from-project](https://github.com/meghna120105/Leetcode_Problems/tree/master/3310-remove-methods-from-project) |
@@ -317,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1096-brace-expansion-ii](https://github.com/meghna120105/Leetcode_Problems/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/meghna120105/Leetcode_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/meghna120105/Leetcode_Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/meghna120105/Leetcode_Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [3310-remove-methods-from-project](https://github.com/meghna120105/Leetcode_Problems/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/meghna120105/Leetcode_Problems/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/meghna120105/Leetcode_Problems/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -434,6 +437,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0835-image-overlap](https://github.com/meghna120105/Leetcode_Problems/tree/master/0835-image-overlap) |
+| [1992-find-all-groups-of-farmland](https://github.com/meghna120105/Leetcode_Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/meghna120105/Leetcode_Problems/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/meghna120105/Leetcode_Problems/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/meghna120105/Leetcode_Problems/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
